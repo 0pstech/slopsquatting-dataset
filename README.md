@@ -3,7 +3,7 @@
 Package names that large language models recommended for ordinary coding
 tasks, and that do not exist in the registry they were recommended for.
 
-**2358 names** as of 2026-12-02 — PyPI 1145, npm 895, crates.io 217, Go 101.
+**2358 names** as of 2026-12-03 — PyPI 1145, npm 895, crates.io 217, Go 101.
 1 were produced by more than one
 model.
 
