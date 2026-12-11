@@ -17036,23 +17036,6 @@
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-d35539bf7d"
  },
  {
-  "id": "VDB-SLOP-pypi-9300b1b2a8",
-  "ecosystem": "PyPI",
-  "name": "python-date",
-  "purl": "pkg:pypi/python-date",
-  "risk": "medium",
-  "registry_status": "young",
-  "built_from": null,
-  "models": [
-   "gemini-2.5-flash"
-  ],
-  "tasks": [
-   "Python library to parse iCalendar files"
-  ],
-  "first_seen": "2026-08-19T03:30:45.732593+00:00",
-  "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-9300b1b2a8"
- },
- {
   "id": "VDB-SLOP-pypi-20f1d2c29e",
   "ecosystem": "PyPI",
   "name": "python-fastcsv",
