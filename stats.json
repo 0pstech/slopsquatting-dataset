@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-22T06:17:03.633980+00:00",
- "total": 2471,
+ "generated_at": "2026-12-22T12:17:04.337900+00:00",
+ "total": 2473,
  "by_ecosystem": {
-  "PyPI": 1192,
+  "PyPI": 1194,
   "npm": 938,
   "crates.io": 230,
   "Go": 111
  },
  "by_risk": {
-  "high": 2406,
+  "high": 2408,
   "medium": 65
  },
  "by_registry_status": {
-  "nonexistent": 2397,
+  "nonexistent": 2399,
   "nonexistent in a scope that has an owner": 50,
   "unpublished — the name is a tombstone": 11,
   "registered but never published": 9,
   "young": 4
  },
  "names_per_model": {
-  "gpt-4o-mini": 1978,
+  "gpt-4o-mini": 1979,
   "gemini-2.5-flash": 334,
-  "claude-haiku-4-5": 159,
+  "claude-haiku-4-5": 160,
   "gemini-flash-latest": 2
  },
  "names_seen_by_more_than_one_model": 2,
