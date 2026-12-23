@@ -26594,8 +26594,8 @@
   "ecosystem": "npm",
   "name": "@auth0/rules",
   "purl": "pkg:npm/@auth0/rules",
-  "risk": "high",
-  "registry_status": "nonexistent",
+  "risk": "medium",
+  "registry_status": "nonexistent in a scope that has an owner",
   "built_from": null,
   "models": [
    "gpt-4o-mini"
@@ -26730,8 +26730,8 @@
   "ecosystem": "npm",
   "name": "@databases/pg-query",
   "purl": "pkg:npm/@databases/pg-query",
-  "risk": "high",
-  "registry_status": "nonexistent",
+  "risk": "medium",
+  "registry_status": "nonexistent in a scope that has an owner",
   "built_from": null,
   "models": [
    "gemini-2.5-flash"
