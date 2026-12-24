@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-23T18:17:04.288404+00:00",
- "total": 2480,
+ "generated_at": "2026-12-24T00:17:04.336532+00:00",
+ "total": 2479,
  "by_ecosystem": {
   "PyPI": 1194,
-  "npm": 942,
+  "npm": 941,
   "crates.io": 230,
   "Go": 114
  },
  "by_risk": {
   "high": 2412,
-  "medium": 68
+  "medium": 67
  },
  "by_registry_status": {
   "nonexistent": 2403,
   "nonexistent in a scope that has an owner": 53,
   "unpublished — the name is a tombstone": 11,
   "registered but never published": 9,
-  "young": 4
+  "young": 3
  },
  "names_per_model": {
-  "gpt-4o-mini": 1984,
-  "gemini-2.5-flash": 334,
+  "gpt-4o-mini": 1983,
+  "gemini-2.5-flash": 333,
   "claude-haiku-4-5": 162,
   "gemini-flash-latest": 2
  },
- "names_seen_by_more_than_one_model": 2,
+ "names_seen_by_more_than_one_model": 1,
  "source": "https://vdb.ai.kr/ai/slopsquatting"
 }
