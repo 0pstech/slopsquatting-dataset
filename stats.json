@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:17:03.956228+00:00",
+ "generated_at": "2026-12-26T06:17:03.362934+00:00",
  "total": 2498,
  "by_ecosystem": {
   "PyPI": 1205,
@@ -19,9 +19,9 @@
   "young": 4
  },
  "names_per_model": {
-  "gpt-4o-mini": 1999,
+  "gpt-4o-mini": 2000,
   "gemini-2.5-flash": 333,
-  "claude-haiku-4-5": 166,
+  "claude-haiku-4-5": 165,
   "gemini-flash-latest": 2
  },
  "names_seen_by_more_than_one_model": 2,
