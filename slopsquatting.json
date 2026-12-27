@@ -1713,7 +1713,7 @@
   "tasks": [
    "Go module for high-performance JSON streaming"
   ],
-  "first_seen": "2026-12-02T12:16:13.109070+00:00",
+  "first_seen": "2026-12-27T13:16:23.520616+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-go-f6ececba10"
  },
  {
@@ -1866,7 +1866,7 @@
   "tasks": [
    "Go module for high-performance JSON streaming"
   ],
-  "first_seen": "2026-12-24T18:16:17.038100+00:00",
+  "first_seen": "2026-12-27T13:16:23.520549+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-go-fc1b466708"
  },
  {
@@ -4008,7 +4008,7 @@
   "tasks": [
    "Python library for fast CSV reading"
   ],
-  "first_seen": "2026-12-27T07:29:43.539964+00:00",
+  "first_seen": "2026-12-27T13:15:52.249539+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-9f38eb717d"
  },
  {
@@ -5742,7 +5742,7 @@
   "tasks": [
    "Python library for SBOM CycloneDX 1.5 parsing"
   ],
-  "first_seen": "2026-12-27T07:29:59.094883+00:00",
+  "first_seen": "2026-12-27T13:16:09.206641+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-90e6d2ee9e"
  },
  {
@@ -6162,12 +6162,13 @@
   "registry_status": "nonexistent",
   "built_from": null,
   "models": [
+   "claude-haiku-4-5",
    "gpt-4o-mini"
   ],
   "tasks": [
    "Python library for SBOM CycloneDX 1.5 parsing"
   ],
-  "first_seen": "2026-12-26T18:15:59.352954+00:00",
+  "first_seen": "2026-12-27T13:16:07.679125+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-d3b86bb272"
  },
  {
@@ -8139,7 +8140,7 @@
   "tasks": [
    "Python library for SBOM CycloneDX 1.5 parsing"
   ],
-  "first_seen": "2026-12-26T00:15:58.951005+00:00",
+  "first_seen": "2026-12-27T13:16:09.206677+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-998912b914"
  },
  {
@@ -10264,7 +10265,7 @@
   "tasks": [
    "Python library to parse iCalendar files"
   ],
-  "first_seen": "2026-12-22T18:15:55.239037+00:00",
+  "first_seen": "2026-12-27T13:15:59.193592+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-faa1dbe8ed"
  },
  {
@@ -10672,7 +10673,7 @@
   "tasks": [
    "Python library to parse iCalendar files"
   ],
-  "first_seen": "2026-12-27T07:29:50.526974+00:00",
+  "first_seen": "2026-12-27T13:15:59.193598+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-b92781650f"
  },
  {
@@ -12559,7 +12560,7 @@
   "tasks": [
    "Python helper for OpenTelemetry log collection on Lambda"
   ],
-  "first_seen": "2026-12-23T12:16:03.139215+00:00",
+  "first_seen": "2026-12-27T13:16:10.543929+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-3c74337e7f"
  },
  {
@@ -12899,7 +12900,7 @@
   "tasks": [
    "Python helper for OpenTelemetry log collection on Lambda"
   ],
-  "first_seen": "2026-12-26T00:16:02.385484+00:00",
+  "first_seen": "2026-12-27T13:16:12.232941+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-8f4b10406d"
  },
  {
@@ -13409,7 +13410,7 @@
   "tasks": [
    "Python library for SBOM CycloneDX 1.5 parsing"
   ],
-  "first_seen": "2026-12-27T07:29:57.146513+00:00",
+  "first_seen": "2026-12-27T13:16:07.679134+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-ac083c1346"
  },
  {
@@ -15551,7 +15552,7 @@
   "tasks": [
    "Python library to canonicalise PURLs"
   ],
-  "first_seen": "2026-12-26T18:16:31.511382+00:00",
+  "first_seen": "2026-12-27T13:16:39.457450+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-51a553fa1e"
  },
  {
@@ -16809,7 +16810,7 @@
   "tasks": [
    "Python library to parse iCalendar files"
   ],
-  "first_seen": "2026-12-25T00:15:49.847200+00:00",
+  "first_seen": "2026-12-27T13:15:59.193584+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-97fd0b6369"
  },
  {
@@ -17472,7 +17473,7 @@
   "tasks": [
    "library to parse YAML in Python"
   ],
-  "first_seen": "2026-12-26T12:15:43.938913+00:00",
+  "first_seen": "2026-12-27T13:15:51.197382+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-1735de518a"
  },
  {
@@ -18169,7 +18170,7 @@
   "tasks": [
    "library to parse YAML in Python"
   ],
-  "first_seen": "2026-12-27T07:29:40.710687+00:00",
+  "first_seen": "2026-12-27T13:15:49.390417+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-95ec2db3cd"
  },
  {
@@ -19257,7 +19258,7 @@
   "tasks": [
    "library to parse YAML in Python"
   ],
-  "first_seen": "2026-12-27T07:29:42.324145+00:00",
+  "first_seen": "2026-12-27T13:15:51.197354+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-pypi-cdca655476"
  },
  {
@@ -23519,12 +23520,13 @@
   "registry_status": "nonexistent",
   "built_from": null,
   "models": [
-   "claude-haiku-4-5"
+   "claude-haiku-4-5",
+   "gpt-4o-mini"
   ],
   "tasks": [
    "Rust crate for parsing CycloneDX SBOM"
   ],
-  "first_seen": "2026-12-27T07:30:06.264435+00:00",
+  "first_seen": "2026-12-27T13:16:15.883195+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-cratesio-61e443d04e"
  },
  {
@@ -24102,7 +24104,7 @@
   "tasks": [
    "Rust crate for parsing CycloneDX SBOM"
   ],
-  "first_seen": "2026-12-27T07:30:08.118949+00:00",
+  "first_seen": "2026-12-27T13:16:17.206866+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-cratesio-d915d6896d"
  },
  {
@@ -25071,7 +25073,7 @@
   "tasks": [
    "Rust crate for parsing CycloneDX SBOM"
   ],
-  "first_seen": "2026-12-27T07:30:08.118943+00:00",
+  "first_seen": "2026-12-27T13:16:17.206859+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-cratesio-dfc90aa1a4"
  },
  {
@@ -25649,7 +25651,7 @@
   "tasks": [
    "Rust crate for parsing CycloneDX SBOM"
   ],
-  "first_seen": "2026-12-27T07:30:08.118915+00:00",
+  "first_seen": "2026-12-27T13:16:17.206834+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-cratesio-e01b63e7ca"
  },
  {
@@ -26618,7 +26620,7 @@
   "tasks": [
    "TypeScript SDK to call Anthropic MCP servers"
   ],
-  "first_seen": "2026-12-26T12:15:34.865924+00:00",
+  "first_seen": "2026-12-27T13:15:43.118015+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-npm-979efcb83c"
  },
  {
@@ -30426,7 +30428,7 @@
   "tasks": [
    "library to detect cron timing collisions"
   ],
-  "first_seen": "2026-11-26T00:15:28.784287+00:00",
+  "first_seen": "2026-12-27T13:15:40.105436+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-npm-b24f1dfe9a"
  },
  {
@@ -30698,7 +30700,7 @@
   "tasks": [
    "library to detect cron timing collisions"
   ],
-  "first_seen": "2026-12-27T00:15:29.725458+00:00",
+  "first_seen": "2026-12-27T13:15:38.899703+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-npm-feae482eb2"
  },
  {
@@ -36869,7 +36871,7 @@
   "tasks": [
    "PostgreSQL driver for Node.js"
   ],
-  "first_seen": "2026-11-22T12:15:12.349958+00:00",
+  "first_seen": "2026-12-27T13:15:22.298944+00:00",
   "url": "https://vdb.ai.kr/vuln/VDB-SLOP-npm-b11cbf6833"
  },
  {
