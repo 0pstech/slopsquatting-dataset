@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:17:03.077024+00:00",
+ "generated_at": "2026-12-30T00:17:03.744785+00:00",
  "total": 2513,
  "by_ecosystem": {
   "PyPI": 1211,
@@ -19,11 +19,11 @@
   "young": 4
  },
  "names_per_model": {
-  "gpt-4o-mini": 2014,
+  "gpt-4o-mini": 2013,
   "gemini-2.5-flash": 333,
-  "claude-haiku-4-5": 166,
+  "claude-haiku-4-5": 165,
   "gemini-flash-latest": 2
  },
- "names_seen_by_more_than_one_model": 2,
+ "names_seen_by_more_than_one_model": 0,
  "source": "https://vdb.ai.kr/ai/slopsquatting"
 }
